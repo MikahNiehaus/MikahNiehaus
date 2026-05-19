@@ -18,10 +18,10 @@ Software Engineer with 8+ years building production systems across healthcare, f
 
 ## By the numbers
 
-- 99.9% uptime across 50+ microservices at iHerb (150+ countries)
-- 60% reduction in manual document processing at Suncoast Credit Union
-- 460+ commits to a 233,000-line HIPAA-compliant platform (AssetBlue)
-- Zero critical security findings at launch (Autofolio)
+- 99.9% uptime across 50+ microservices (150+ countries)
+- 60% reduction in manual document processing (enterprise fintech)
+- 460+ commits to a 233,000-line HIPAA-compliant platform
+- Zero critical security findings at launch
 
 ## Connect
 
