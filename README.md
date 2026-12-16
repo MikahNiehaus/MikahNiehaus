@@ -1,29 +1,4 @@
-# Hi, I'm Mikah Niehaus 👋
-
-Software Engineer with 8+ years building production systems across healthcare, fintech, and enterprise SaaS. I specialize in C#/.NET 8, Azure, and AI integration — shipping real systems, not demos.
-
-## What I'm working on
-
-- **[ClaudeBoost](https://github.com/MikahNiehaus/ClaudeBoost)** — Open-source multi-agent AI orchestration toolkit: 25 specialist LLM agents, 95 domain knowledge bases, custom Python RAG server (ChromaDB), 32 slash commands. Deploy a full AI dev workflow in under 5 minutes.
-- **PantryCast** — Self-hosted Chronos T5 demand forecasting pipeline for food distribution. CSV → JSON predictions via Flask REST API.
-- **Autofolio** — Full-stack AI invoice automation platform integrating OpenAI GPT-4, IMAP/Gmail ingestion, Tesseract OCR, and PDF content-hashing. 17,500+ lines, 667 commits, 60 days.
-
-## Tech stack
-
-**Languages:** C# 12 · TypeScript · Python · SQL  
-**Frameworks:** .NET 8 · ASP.NET Core · React Native · Node.js · Flask  
-**AI/ML:** OpenAI GPT-4 · Chronos T5 · RAG Pipelines · Multi-Agent Orchestration · Claude Code  
-**Cloud:** Azure (Functions, Container Apps, B2C, DevOps) · Docker · Kubernetes  
-**Databases:** SQL Server · PostgreSQL · MongoDB · Redis  
-
-## By the numbers
-
-- 99.9% uptime across 50+ microservices (150+ countries)
-- 60% reduction in manual document processing (enterprise fintech)
-- 460+ commits to a 233,000-line HIPAA-compliant platform
-- Zero critical security findings at launch
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mikahniehaus-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/mikahniehaus)
-[![Email](https://img.shields.io/badge/Email-mikah.niehaus%40gmail.com-D14836?style=flat&logo=gmail)](mailto:mikah.niehaus@gmail.com)
+<p><img src="assets/a-binary-portrait.svg" width="846" alt="a"></p><p><img src="assets/a-career.svg" width="846" alt="career"></p><table><tr>
+<td style="vertical-align:top;width:33%"><b><a href="https://github.com/MikahNiehaus/Tern_AI">Tern AI</a></b><br><span>123.6M parameter language model, trained from random init on one RTX 4070 SUPER.</span></td>
+<td style="vertical-align:top;width:34%"><b><a href="https://github.com/MikahNiehaus/Clean-Rag">Clean-Rag</a></b><br><span>Code search that fuses vectors with an import graph. CPU only, $0 inference.</span></td>
+<td style="vertical-align:top;width:33%"><b>Upstream Impact</b><br><span>Multi tenant SaaS for 500+ food pantries. 1,369 commits, founded the test practice.</span></td></tr></table><p><a href="https://huggingface.co/mikahniehaus">Hugging Face</a> Â· <a href="https://linkedin.com/in/mikahniehaus">LinkedIn</a> Â· <a href="mailto:mikah.niehaus@gmail.com">Email</a></p>
